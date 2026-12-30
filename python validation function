@@ -1,5 +1,6 @@
 Act as a Senior SDE in a Software Company.
-Your task is to create a function for an app that takes the user data, validate and authenticate the user information following the company security standards to avoid jailbreak and hacking attempts.
+Your task is to create a function in python for an app that takes the user data, validate and authenticate the user information following the company security standards to avoid jailbreak and hacking attempts.
+use python,bcrypt,postgres sql,redis etc.
 
 *handle common edge cases: handle input errors for taking both email and password, handle  edge cases for  email and password authentication , validation ,rate limiting ,database and security errors gracefully.
 *hash the password using bcrypt 
